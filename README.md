@@ -45,18 +45,19 @@ PC installed with SCILAB
     xtitle("Inverse FFT Output", "n", "x(n)");
 
 
+
+ 
+
 ### CALCULATIONS:
-<img width="979" height="1533" alt="WhatsApp Image 2026-11-10 at 2 02 38 PM" src="https://github.com/user-attachments/assets/08d9c015-8b51-4fe8-989c-b1ad6f339124" />
+<img width="1728" height="2879" alt="WhatsApp Image 2026-12-08 at 9 28 11 PM" src="https://github.com/user-attachments/assets/a038e196-07b5-4873-8966-3c33672ed414" />
+<img width="1728" height="2914" alt="WhatsApp Image 2026-12-08 at 9 28 11 PM (1)" src="https://github.com/user-attachments/assets/570bfc8a-1677-453d-b934-570deee430f7" />
+<img width="1728" height="2901" alt="WhatsApp Image 2026-12-08 at 9 28 12 PM" src="https://github.com/user-attachments/assets/2eefff76-507d-437a-93eb-a9dbbd190757" />
 
-<img width="1019" height="1554" alt="WhatsApp Image 2026-11-10 at 2 02 50 PM" src="https://github.com/user-attachments/assets/c6198ddd-394e-436e-a317-de096adc30dd" />
+<img width="740" height="1280" alt="WhatsApp Image 2026-12-08 at 9 28 04 PM" src="https://github.com/user-attachments/assets/d312b6c4-5152-44b2-885b-8b7c9c4ae096" />
 
-<img width="855" height="1470" alt="WhatsApp Image 2026-11-10 at 2 03 08 PM" src="https://github.com/user-attachments/assets/91596756-348b-480c-b5ac-f033d385c288" />
+<img width="746" height="1280" alt="WhatsApp Image 2026-12-08 at 9 28 05 PM" src="https://github.com/user-attachments/assets/9e2704df-e388-4bf6-ab36-72db7850f235" />
+<img width="854" height="1280" alt="WhatsApp Image 2026-12-08 at 9 28 06 PM" src="https://github.com/user-attachments/assets/800ef68d-595b-41da-9cd5-8842f79edef4" />
 
-<img width="987" height="1514" alt="WhatsApp Image 2026-11-10 at 2 03 23 PM" src="https://github.com/user-attachments/assets/f13f8216-fcd2-4e0a-89f3-868e258548f9" />
-
-### SAMPLE OUTPUT:
-
-<img width="1599" height="1307" alt="WhatsApp Image 2026-11-10 at 2 03 43 PM" src="https://github.com/user-attachments/assets/937e0fb0-0a8c-4e73-98b9-1a9b4f7025fa" />
 
 ## RESULT:
 Thus,  DFT using FFT-ALGORITHM for two given sequences were performed and its result was verified.
